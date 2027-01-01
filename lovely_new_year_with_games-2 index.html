@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fff1f6">
+<title>Happy New Year, My Love ♡</title>
+<style>
+:root{--rose:#e96f9c;--berry:#a94370;--ink:#71334e;--paper:#fffafd;--line:#f3c9da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;overflow-x:hidden;color:var(--ink);font-family:Georgia,serif;background:linear-gradient(145deg,#fff1f6,#f8efff 55%,#ffeaf1)}
+button,textarea{font:inherit}.floating{position:fixed;z-index:0;bottom:-35px;pointer-events:none;color:#f28bb0;opacity:0;animation:floatUp linear forwards;text-shadow:0 2px 9px #ee8eae55}@keyframes floatUp{12%,88%{opacity:.55}100%{transform:translateY(-112vh) rotate(40deg);opacity:0}}
+.hero{position:relative;z-index:1;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:50px 15px 75px}
+.kicker{font:700 11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#c45b82}
+h1{margin:22px 0 14px;font-size:clamp(42px,9vw,82px);line-height:1.12;font-weight:normal;color:#a83f6c}.word{display:block;white-space:nowrap}.letter{display:inline-block;opacity:0;animation:arrive .8s cubic-bezier(.2,.8,.2,1) forwards}@keyframes arrive{0%{opacity:0;filter:blur(5px);transform:translate(var(--x),var(--y)) rotate(var(--r)) scale(.5)}75%{opacity:1;filter:blur(0);transform:scale(1.08)}100%{opacity:1;transform:none}}
+.sub{max-width:540px;color:#87516a;font-size:clamp(16px,2.5vw,20px);line-height:1.7;opacity:0;animation:fade 1s 2.25s forwards}@keyframes fade{to{opacity:1}}
+button{border:0;border-radius:999px;padding:14px 24px;background:linear-gradient(135deg,#ff9cbd,#e66c9a);color:white;font:bold 13px Arial,sans-serif;letter-spacing:.06em;box-shadow:0 8px 22px #d95c8b3b;cursor:pointer;transition:transform .2s,box-shadow .2s}button:hover{transform:translateY(-2px);box-shadow:0 12px 26px #d95c8b55}button:focus-visible,textarea:focus-visible{outline:3px solid #bd5b86;outline-offset:3px}
+.love{margin-top:25px;opacity:0;animation:fade .8s 2.65s forwards,pulse 2s 3.4s infinite}@keyframes pulse{50%{box-shadow:0 0 0 12px #ff91b522,0 8px 22px #d95c8b44}}
+.scroll{position:absolute;bottom:20px;color:#bd7793;font:11px Arial,sans-serif;letter-spacing:.12em}
+section{position:relative;z-index:1}.content{width:min(100%,720px);margin:auto;padding:68px 16px 80px;scroll-margin:12px}
+.heading{text-align:center;font-size:clamp(29px,6vw,43px);font-weight:normal;color:#a83f6c;margin:0 0 9px}.intro{text-align:center;color:#96647a;line-height:1.6;margin:0 auto 25px}
+.panel{background:#ffffffdf;border:1px solid var(--line);border-radius:25px;padding:clamp(21px,5vw,35px);box-shadow:0 15px 42px #b75c801c;margin:20px 0;animation:panelIn .65s both}@keyframes panelIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.panel-head{display:flex;align-items:center;justify-content:center;gap:10px;color:#a94370;font-size:25px;margin:0 0 10px}.icon-bubble{width:48px;height:48px;display:inline-grid;place-items:center;border-radius:50%;background:linear-gradient(145deg,#ffe0ec,#f1e5ff);box-shadow:inset 0 0 0 1px #f3c4d8,0 5px 13px #d78ba622;font-size:25px;animation:bob 2.6s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-5px) rotate(5deg)}}
+.panel-desc{text-align:center;color:#95647a;line-height:1.6}
+.track{height:9px;background:#f4dce6;border-radius:20px;overflow:hidden;margin:18px 0}.bar{height:100%;width:0;background:linear-gradient(90deg,#ff9cba,#c78bea);transition:width .45s}
+.qcard{background:#fff;border:1px solid #f3d2df;border-radius:20px;padding:22px;animation:questionIn .5s both}@keyframes questionIn{from{opacity:0;transform:translateX(18px) scale(.98)}to{opacity:1;transform:none}}
+.qmeta{display:flex;align-items:center;gap:9px;color:#c65d88;font:700 11px Arial,sans-serif;letter-spacing:.14em}.qheart{font-size:21px;animation:heartbeat 1.5s infinite}@keyframes heartbeat{0%,100%{transform:scale(1)}15%{transform:scale(1.22)}30%{transform:scale(1)}}
+.qtext{font-size:clamp(21px,4vw,29px);line-height:1.38;color:#783650;margin:14px 0 20px}
+textarea{width:100%;min-height:115px;resize:vertical;border:1.5px solid #efc2d4;border-radius:15px;padding:14px;background:#fffafd;color:#633149;line-height:1.5;outline:none}textarea:focus{border-color:#e879a1;box-shadow:0 0 0 4px #f9dce8}
+.options{display:grid;gap:10px}.option{display:flex;align-items:center;gap:12px;padding:13px 15px;border:1.5px solid #f0c9d8;border-radius:14px;background:#fffafd;cursor:pointer}.option:has(input:checked){border-color:#e66f9a;background:#fff0f6}.option input{accent-color:#d95386;width:18px;height:18px}
+.feedback{min-height:22px;margin-top:9px;color:#bd4b79;font:13px Arial,sans-serif}.actions{display:flex;justify-content:flex-end;margin-top:14px}.secondary{background:#f7e6ee;color:#a94370;box-shadow:none}
+.gamearea{position:relative;height:210px;overflow:hidden;border:1px dashed #e9b9ce;border-radius:18px;background:radial-gradient(ellipse at 50% 20%,#fff8fc,#fceaf3);margin:16px 0}
+.catchheart{position:absolute;top:-42px;border:0;background:none!important;box-shadow:none!important;color:#ed75a2;font-size:31px;padding:0;margin:0;animation:drop linear forwards;text-shadow:0 3px 8px #e58bad66}
+@keyframes drop{to{top:225px;transform:rotate(30deg)}}
+.game-score{font:700 13px Arial,sans-serif;color:#b34f7b;text-align:center}.game-buttons{text-align:center}.game-result{min-height:25px;text-align:center;color:#a94370;line-height:1.5}
+.result{display:none;text-align:center}.result.show{display:block;animation:panelIn .6s both}.scorepill{display:inline-block;background:#fff0f6;color:#b44472;border-radius:30px;padding:9px 15px;font:bold 13px Arial,sans-serif}.result p{line-height:1.65;color:#89546b}.share-status{min-height:23px;color:#a34a70;font:13px Arial,sans-serif;margin-top:10px}
+footer{text-align:center;color:#bd7793;font:11px Arial,sans-serif;letter-spacing:.12em;margin-top:28px}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}.floating{display:none}}
+</style></head>
+<body>
+<header class="hero">
+ <div class="kicker">A little surprise, made with love</div>
+ <h1 aria-label="Happy New Year My Love"><span class="word" id="w1"></span><span class="word" id="w2"></span><span class="word" id="w3"></span></h1>
+ <p class="sub">A fresh year, a thousand little moments, and one person who makes them all feel special. I made something just for you. ♡</p>
+ <button class="love" id="love">I LOVE YOU ♡</button>
+ <div class="scroll">A LITTLE SURPRISE IS WAITING BELOW ↓</div>
+</header>
+<main class="content" id="questions">
+ <h2 class="heading">A Few Little Questions 💗</h2><p class="intro">Take your time, answer from your heart, and let's keep these memories close.</p>
+ <section class="panel" aria-label="Love questions">
+  <h3 class="panel-head"><span class="icon-bubble">💌</span> Our Little Love Quiz</h3>
+  <p class="panel-desc">Five questions, five little pieces of your heart.</p>
+  <div class="track"><div class="bar" id="bar"></div></div>
+  <div class="qcard" id="qcard"><div class="qmeta"><span class="qheart">💗</span><span id="qcount">QUESTION 1 OF 5</span></div><div class="qtext" id="qtext"></div><div id="answer"></div><div class="feedback" id="feedback" aria-live="polite"></div><div class="actions"><button id="next">NEXT QUESTION →</button></div></div>
+  <div class="result" id="result"><div class="icon-bubble" style="margin:auto">💞</div><h3 class="panel-head">Your answers are full of love!</h3><div class="scorepill" id="score"></div><p>Now share your answers and your score with me. ♡</p><button id="share">SHARE MY ANSWERS ♡</button><div class="share-status" id="shareStatus" aria-live="polite"></div><button class="secondary" id="again">PLAY QUESTIONS AGAIN ↻</button></div>
+ </section>
+ <section class="panel" aria-label="Catch my heart game">
+  <h3 class="panel-head"><span class="icon-bubble">🫶</span> Catch My Heart</h3>
+  <p class="panel-desc">Catch as many falling hearts as you can before the 20 seconds run out!</p>
+  <div class="game-score" id="gameScore">Hearts caught: 0 &nbsp;·&nbsp; Time: 20s</div>
+  <div class="gamearea" id="gamearea" aria-label="Tap falling hearts to catch them"></div>
+  <div class="game-buttons"><button id="startGame">START THE GAME ♡</button></div>
+  <div class="game-result" id="gameResult" aria-live="polite">Ready when you are, sweetheart!</div>
+ </section>
+ <section class="panel" aria-label="Love note surprise">
+  <h3 class="panel-head"><span class="icon-bubble">🎀</span> One More Little Surprise</h3>
+  <p class="panel-desc">Tap to open a tiny reminder.</p>
+  <div class="game-buttons"><button id="surprise">OPEN MY LITTLE NOTE 💗</button></div>
+  <p class="game-result" id="surpriseText" aria-live="polite"></p>
+ </section>
+ <footer>MADE WITH ALL MY HEART ♡</footer>
+</main>
+<script>
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function makeLetters(id,str,delay){[...str].forEach((ch,i)=>{const s=document.createElement('span');s.className='letter';s.textContent=ch===' '?' ':ch;const dirs=[[-120,-65,-18],[120,-70,18],[-90,80,-12],[90,75,14],[0,-110,-8],[0,100,8]];const d=dirs[(i*7+str.length)%6];s.style.setProperty('--x',d[0]+'px');s.style.setProperty('--y',d[1]+'px');s.style.setProperty('--r',d[2]+'deg');s.style.animationDelay=(delay+i*.075)+'s';document.getElementById(id).appendChild(s)})}
+makeLetters('w1','Happy',.2);makeLetters('w2','New Year',.65);makeLetters('w3','My Love ♡',1.15);
+function floatHeart(){if(reduce)return;const h=document.createElement('span');h.className='floating';h.textContent=['♥','♡','❤','💗'][Math.floor(Math.random()*4)];h.style.left=Math.random()*100+'vw';h.style.fontSize=(13+Math.random()*24)+'px';h.style.animationDuration=(8+Math.random()*9)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),18000)}
+for(let n=0;n<15;n++)setTimeout(floatHeart,n*300);setInterval(floatHeart,850);
+document.getElementById('love').onclick=()=>{const hero=document.querySelector('.hero');hero.style.display='none';document.getElementById('questions').scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});document.getElementById('qcard').focus?.();};
+
+const qs=[
+ {q:'What is your favourite part of this year?',type:'text',hint:'Tell me about your favourite moment…'},
+ {q:'What is the beautiful moment we both shared together?',type:'text',hint:'Write about that special moment…'},
+ {q:'What does Paragadeesh like to eat?',type:'choice',opts:['Noodles','Pizza','Sanjanaa'],correct:2},
+ {q:'If you could make one wish about us, what would it be?',type:'text',hint:'Make a wish for us…'},
+ {q:'If we could spend one whole day together, what would you want us to do?',type:'text',hint:'Describe our perfect day…'}
+];
+let qi=0,answers=['','','','',''],quizScore=0,catchScore=0;
+const qcard=document.getElementById('qcard'),answer=document.getElementById('answer'),feedback=document.getElementById('feedback');
+function renderQuestion(){const q=qs[qi];qcard.style.animation='none';void qcard.offsetWidth;qcard.style.animation='';document.getElementById('qcount').textContent=`QUESTION ${qi+1} OF 5`;document.getElementById('qtext').textContent=q.q;document.getElementById('bar').style.width=(qi/5*100)+'%';feedback.textContent='';answer.innerHTML='';
+ if(q.type==='text'){const t=document.createElement('textarea');t.id='typed';t.placeholder=q.hint;t.value=answers[qi];answer.appendChild(t)}
+ else{const list=document.createElement('div');list.className='options';q.opts.forEach((v,n)=>{const l=document.createElement('label');l.className='option';const r=document.createElement('input');r.type='radio';r.name='food';r.value=n;r.checked=answers[qi]===v;const span=document.createElement('span');span.textContent=v;l.append(r,span);list.appendChild(l)});answer.appendChild(list)}
+ document.getElementById('next').textContent=qi===4?'SEE MY ANSWERS ♡':'NEXT QUESTION →'}
+function saveAnswer(){const q=qs[qi];if(q.type==='text'){const t=document.getElementById('typed'),v=t.value.trim();if(!v){feedback.textContent='Write a little answer before moving on. ♡';t.focus();return false}answers[qi]=v}else{const r=answer.querySelector('input:checked');if(!r){feedback.textContent='Choose one answer to continue. ♡';return false}answers[qi]=q.opts[Number(r.value)]}return true}
+function showResult(){quizScore=answers[2]===qs[2].opts[qs[2].correct]?1:0;document.getElementById('bar').style.width='100%';qcard.style.display='none';document.getElementById('result').classList.add('show');document.getElementById('score').textContent=`Quiz score: ${quizScore} / 1 · All 5 questions answered`}
+document.getElementById('next').onclick=()=>{if(!saveAnswer())return;if(qi<4){qi++;renderQuestion()}else showResult()};renderQuestion();
+function shareText(){return ['A little love quiz 💗','',...qs.flatMap((q,n)=>[`${n+1}. ${q.q}`,answers[n],'']),`Love quiz score: ${quizScore} / 1`,`Catch My Heart score: ${catchScore} hearts`,'','Sent with love ♡'].join('\n')}
+document.getElementById('share').onclick=async()=>{const status=document.getElementById('shareStatus'),txt=shareText();try{if(navigator.share){await navigator.share({title:'My answers for you ♡',text:txt});status.textContent='Share menu opened — choose your chat! ♡'}else if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(txt);status.textContent='Copied! Paste your answers into your chat. ♡'}else{const t=document.createElement('textarea');t.value=txt;document.body.appendChild(t);t.select();const ok=document.execCommand('copy');t.remove();status.textContent=ok?'Copied! Paste your answers into your chat. ♡':'Sharing is unavailable. Please copy your answers manually.'}}catch(e){if(e.name!=='AbortError')status.textContent='Could not share right now. Please try again.'}};
+document.getElementById('again').onclick=()=>{qi=0;answers=['','','','',''];document.getElementById('result').classList.remove('show');qcard.style.display='block';renderQuestion()};
+
+// Catch My Heart: tap hearts to score; interval is cleaned up when the game ends/restarts.
+let remaining=20,running=false,tick=null,spawner=null;const arena=document.getElementById('gamearea'),gameScore=document.getElementById('gameScore'),gameResult=document.getElementById('gameResult');
+function updateGame(){gameScore.textContent=`Hearts caught: ${catchScore} · Time: ${remaining}s`}
+function spawn(){if(!running)return;const b=document.createElement('button');b.className='catchheart';b.type='button';b.textContent=['♥','♡','💗'][Math.floor(Math.random()*3)];b.style.left=Math.max(2,Math.random()*88)+'%';b.style.animationDuration=(2.1+Math.random()*1.4)+'s';b.setAttribute('aria-label','Catch heart');b.addEventListener('click',()=>{if(!running)return;catchScore++;updateGame();b.remove()});arena.appendChild(b);setTimeout(()=>b.remove(),3800)}
+function finish(){running=false;clearInterval(tick);clearInterval(spawner);arena.querySelectorAll('.catchheart').forEach(x=>x.remove());updateGame();gameResult.textContent=`Time is up! You caught ${catchScore} hearts. ${catchScore>=12?'Amazing! Your heart-catching skills are adorable! ♡':'Every heart counts. Want to try again? ♡'}`}
+document.getElementById('startGame').onclick=()=>{clearInterval(tick);clearInterval(spawner);arena.innerHTML='';catchScore=0;remaining=20;running=true;updateGame();gameResult.textContent='Catch them, catch them! 💗';document.getElementById('startGame').textContent='RESTART GAME ↻';spawn();spawner=setInterval(spawn,620);tick=setInterval(()=>{remaining--;updateGame();if(remaining<=0)finish()},1000)};
+document.getElementById('surprise').onclick=()=>{document.getElementById('surpriseText').textContent='No matter what this new year brings, my favourite place will always be beside you. Thank you for making my world brighter. I love you! ♡';document.getElementById('surprise').textContent='OPENED WITH LOVE 💗'};
+</script></body></html>
